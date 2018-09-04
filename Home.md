@@ -1,10 +1,9 @@
-## 新榜微信文章抓取客户端（APSpider）
 > 这是以前给新媒体运营同事写的爬虫软件，用了一段时间就没用了（唉、气死我了）。
 
 > 目前只抓取了新榜的日榜（周榜、月榜类似，换下地址即可）下，各行业的前50个公众号下的7天热门文章和最新发布文章
 
 如下所示：
-[](images/1.png)
+![](images/1.png)
 
 ### 技术架构：
 1. nw.js
@@ -23,14 +22,14 @@
 
 ### 使用说明
 1. 由于新榜在公众号详细页面设置了登录权限（如：https://www.newrank.cn/public/info/detail.html?account=rmrbwx），只有登录后可访问，并且获取公众号文章的接口：https://www.newrank.cn/xdnphb/detail/getAccountArticle ，也是带了安全校验字段，所以登录是必须要走的过程，所以点击登录后，程序打开登录页面，并获取二维码，如图：
-[](images/2.png)
+![](images/2.png)
 用自己的微信扫一扫，授权登录即可，程序自动进入公众号列表：https://www.newrank.cn/public/info/list.html?period=day&type=data
-[](images/3.png)
+![](images/3.png)
 2. 选择行业，点击开始即可，程序将获取所选行业下公众号的热门文章及最新发布文章，并存储至管理后台（APSpider_admin）
 > 最初的版本是一键获取全部行业的文章，后面想想，还是自己想获取哪些行业的就获取哪些行业的
-[](images/4.png)
+![](images/4.png)
 3. 进入后台，在文章管理中即可查看
-[](images/5.png)
+![](images/5.png)
 
 ### 其他
 1. 新榜的所有ajax都带有安全校验字段和cookie，cookie倒是好办，登录后获取cookie存储起来，带到ajax的请求头中即可，至于校验字段，着实费了一些时间，这个不再这里详述破解方法，有时间我会在csdn中写写破解的思路。
